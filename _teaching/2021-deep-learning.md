@@ -11,6 +11,6 @@ location: "Braunschweig, Germany"
 I established the course at TU Braunschweig in 2021, and it has been offered every summer semester since then. Since 2023, Dr. Pedro Marco Achanccaray Diaz joined me in this lecture.
 
 
-**Award:** In 2024 the course received the TU Braunschweig award **Best International Teaching**, which recognizes it as the best international course.
+**Award:** In 2024, the course received the **Best International Teaching Award** at Technical University of Braunschweig.
 
 More information is on the [course page](https://www.tu-braunschweig.de/igp/lehre/summersemester/deep-learning-1/).
