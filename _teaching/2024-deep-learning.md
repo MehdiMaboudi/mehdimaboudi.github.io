@@ -1,17 +1,20 @@
 ---
-title: "Deep Learning"
+title: "Teaching experience 100"
 collection: teaching
-type: "Interdisciplinary university qualification course"
-permalink: /teaching/2024-deep-learning
-venue: "Technical University of Braunschweig,Institute of Geodesy and Photogrammetry"
-date: since 2019
-location: "Braunschweig, Germany"
+type: "Undergraduate course"
+permalink: /teaching/2014-spring-teaching-1
+venue: "University 1, Department"
+date: 2014-01-01
+location: "City, Country"
 ---
 
-I established the course at TU Braunschweig and have taught it every summer semester since 2019.
-Since 2022. Dr. Pedro Marco Achanccaray Diaz joined me in this lecture.
+This is a description of a teaching experience. You can use markdown like any other post.
+test
+Heading 1
+======
 
+Heading 2
+======
 
-**Award:** In 2024 the course received the TU Braunschweig award ** Best International Teaching**, which recognizes it as the best international course.
-
-More information is on the [course page](https://www.tu-braunschweig.de/igp/lehre/summersemester/deep-learning-1/).
+Heading 3
+======
