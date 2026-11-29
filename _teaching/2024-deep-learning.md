@@ -3,7 +3,7 @@ title: "Deep Learning"
 collection: teaching
 type: "Interdisciplinary university qualification course"
 permalink: /teaching/2024-deep-learning
-venue: "Technical University of Braunschweig,<br>Institute of Geodesy and Photogrammetry"
+venue: "Technical University of Braunschweig,Institute of Geodesy and Photogrammetry"
 date: since 2019
 location: "Braunschweig, Germany"
 ---
